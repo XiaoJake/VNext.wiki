@@ -1,0 +1,4 @@
+https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247601226&idx=1&sn=514282c996cc25fbb53dd884f5eaa1be&chksm=96f13e1ea186b70838836d8cdc771187fb454023cfe4f6e2b8dad5b9941fa5efc499ba73a53d&mpshare=1&scene=1&srcid=0804zIGqacop4S8id5bNN2DE&sharer_sharetime=1659584937130&sharer_shareid=27659cfc69b2d1e23cce8713b78021ba&version=4.0.8.6027&platform=win#rd
+
+
+基于 vision transformer， 该文章提出了一种 offline 的 VIS 算法：SeqFormer。SeqFormer为视频中的每一个物体建立对应的特征，并使该特征拥有提取全局信息的能力。与现有的算法不同，SeqFormer 提出了一个 Query 分离的机制，将 Instance Query 分离成 Box Query，在每一帧分别去提取该物体对应位置的信息，然后进行聚合以在 video-level 更有效地表示每个 instance。在不使用任何tracking branches以及后处理的情况下，SeqFormer 在 YouTube-VIS 达到了 47.4 AP （ResNet-50）和 49.0 AP (ResNet-101) 的精度，分别超过了目前的最优算法 4.6 和 4.4 AP。
